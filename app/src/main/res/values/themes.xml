@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.NothingiOSLauncher" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:fontFamily">@font/ios_sf_pro</item>
+        <item name="fontFamily">@font/ios_sf_pro</item>
+    </style>
+</resources>
